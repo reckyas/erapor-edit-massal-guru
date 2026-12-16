@@ -1,0 +1,41 @@
+{
+  "$catatan": "Dikelola studio-kit (pasang.mjs). 'berkas' = sidik isi saat dipasang; dipakai --perbarui untuk mengenali berkas yang sudah diubah di proyek.",
+  "versi": "0.4.0",
+  "dipasang": "2026-12-16T06:14:25.167Z",
+  "diperbarui": "2026-12-16T06:14:25.167Z",
+  "nilai": {
+    "proyek": "e-Rapor Edit Massal Guru",
+    "ceo": "Reckyas",
+    "branchUtama": "main"
+  },
+  "jabatan": [
+    "code-reviewer",
+    "cto",
+    "frontend-engineer",
+    "qa-engineer",
+    "security-engineer"
+  ],
+  "berkas": {
+    ".claude/agents/code-reviewer.md": "b846dd91497a9745",
+    ".claude/agents/cto.md": "31f8237a3719d0fe",
+    ".claude/agents/frontend-engineer.md": "cb5e388801cdc9fd",
+    ".claude/agents/qa-engineer.md": "7b4de0e62b815b68",
+    ".claude/agents/security-engineer.md": "e64686a6ae883ff4",
+    ".claude/hooks/jaga-wilayah.mjs": "dc0fe769cf105145",
+    ".claude/hooks/wilayah-lib.mjs": "014bbd791abaf45e",
+    ".claude/hooks/wilayah-lib.test.mjs": "65e904fb1327f8d6",
+    ".claude/skills/uji-fitur/SKILL.md": "ba735d0b2a3f9355",
+    ".claude/skills/uji-fitur/triase-lib.mjs": "4b26bb3a8e01c161",
+    ".claude/skills/uji-fitur/triase-lib.test.mjs": "2cc61cba4adfd08d",
+    ".claude/skills/uji-fitur/triase.mjs": "a261a8ff6e9099ce",
+    ".claude/statusline.mjs": "acd1bd2edf38aec7",
+    "docs/tim/SOP_TIM.md": "93a87f929a6fe210",
+    "docs/tim/templat/KEPUTUSAN.md": "5d584c34f35606a8",
+    "docs/tim/templat/LAPORAN.md": "4bf23109f5f2f322",
+    "docs/tim/templat/TIKET.md": "6a3e9a02f597ec11",
+    "tools/tim/meja-lib.mjs": "d5ebbe6592afb637",
+    "tools/tim/meja-lib.test.mjs": "497d482dfa8f25c3",
+    "tools/tim/meja.mjs": "ce7e7d0f40294ee5",
+    "tools/tim/statusline.test.mjs": "1a7289f1fbe0d763"
+  }
+}

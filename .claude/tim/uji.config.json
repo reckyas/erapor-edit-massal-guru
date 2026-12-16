@@ -1,0 +1,66 @@
+{
+  "$catatan": "Triase uji-fitur (semua kunci opsional; bawaan di triase-lib.mjs). area: perintah uji dasar per paket, mis. { \"server\": { \"path\": \"^server/\", \"dasar\": [\"npm test --prefix server\"] } }. pemicu: menambah/menimpa bawaan, mis. { \"id\": \"JALUR_PANAS\", \"bobot\": \"tinggi\", \"dim\": \"P\", \"path\": [\"^server/src/hot/\"], \"isi\": [\"findMany\\(\"], \"isiPath\": \"^server/\", \"blok\": [\"P1\"] } (dim K/P/KP; isiPath membatasi isi ke path itu); { \"id\": \"DEPENDENSI\", \"hapus\": true } membuang bawaan. blok: tambah/timpa/hapus blok uji, mis. { \"K5\": \"OWASP ZAP baseline\", \"H1\": { \"ket\": \"Uji HP fisik\", \"area\": [\"android\"], \"kecualiPemicu\": [\"RAHASIA\"] }, \"P2\": null } — blok ber-area hanya wajib bila areanya tersentuh (kecuali --rilis). kombinasi: [{ \"semua\": [\"SKEMA-DB\", \"JALUR_PANAS\"], \"tingkat\": \"T3\", \"ket\": \"DB + jalur panas bersamaan\" }]. bukanDokumen: regex berkas yang selalu dihitung kode (mis. \"^docs/test-vectors\\.md$\"). abaikanIsi: regex berkas test yang baris tambahannya tidak memicu isi (bawaan: *.test.*, tests/, *_test.go, …; [] mematikan). dokumen: menimpa pola dokumen bawaan.",
+  "area": {
+    "ekstensi": {
+      "path": "^extension/",
+      "dasar": [
+        "node --check extension/content.js",
+        "node --check extension/kepsek.js",
+        "pytest tests"
+      ]
+    },
+    "uji": {
+      "path": "^tests/",
+      "dasar": [
+        "pytest tests"
+      ]
+    }
+  },
+  "pemicu": [
+    {
+      "id": "TULIS-SERVER",
+      "bobot": "kritis",
+      "ket": "pemanggilan endpoint simpan e-Rapor (menulis data sekolah)",
+      "dim": "K",
+      "isi": [
+        "simpan_editpembelajaran",
+        "simpan_ks"
+      ],
+      "isiPath": "^extension/"
+    },
+    {
+      "id": "PETA-GURU",
+      "bobot": "tinggi",
+      "ket": "logika peta guru / pencocokan / pemulihan Dapodik",
+      "dim": "K",
+      "isi": [
+        "mergePeta",
+        "banding\\(",
+        "finder\\(",
+        "localStorage"
+      ],
+      "isiPath": "^extension/"
+    },
+    {
+      "id": "MANIFEST",
+      "bobot": "tinggi",
+      "ket": "manifest ekstensi (matches, world, izin)",
+      "dim": "K",
+      "path": [
+        "^extension/manifest\\.json$"
+      ]
+    },
+    {
+      "id": "DOM-HTML",
+      "bobot": "tinggi",
+      "ket": "penyisipan HTML (risiko XSS dari data halaman)",
+      "dim": "K",
+      "isi": [
+        "innerHTML",
+        "insertAdjacentHTML",
+        "outerHTML"
+      ],
+      "isiPath": "^extension/"
+    }
+  ]
+}

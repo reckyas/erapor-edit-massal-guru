@@ -1,0 +1,60 @@
+{
+  "$catatan": "Peta wilayah tulis per jabatan Mode Tim (docs/tim/SOP_TIM.md). Ditegakkan .claude/hooks/jaga-wilayah.mjs untuk Edit/Write/NotebookEdit. Glob relatif ke root worktree; ** lintas folder, * satu segmen; tidak peka huruf besar. Peran yang tidak ada di sini (Explore, general-purpose, sesi biasa) = Mode Solo, tidak dibatasi. Hanya CTO yang mengubah berkas ini.",
+  "terlarang": [
+    "**/keystore.properties",
+    "**/*.jks",
+    "**/*.keystore",
+    "**/*.p12",
+    "**/*.pem",
+    "**/peta_guru_*.json",
+    "**/data_pembelajaran_guru*.csv"
+  ],
+  "singleWriter": [
+    "docs/PROGRESS.md",
+    "docs/BUGLOG.md",
+    "docs/BUGLOG_DETAIL.md",
+    "docs/arsip/**",
+    "docs/plans/IMPLEMENTATION_PLAN*.md",
+    "docs/tim/PAPAN.md",
+    "docs/tim/SOP_TIM.md",
+    "**/CLAUDE.md",
+    "**/AGENTS.md",
+    ".claude/**",
+    ".agents/**",
+    ".gitignore"
+  ],
+  "peran": {
+    "cto": {
+      "tulis": [
+        "**"
+      ],
+      "bolehSingleWriter": true
+    },
+    "frontend-engineer": {
+      "tulis": [
+        "extension/**",
+        "README.md",
+        "docs/tim/laporan/**"
+      ]
+    },
+    "qa-engineer": {
+      "tulis": [
+        "tests/**",
+        "docs/QA_CHECKLIST.md",
+        "docs/tim/laporan/**"
+      ]
+    },
+    "security-engineer": {
+      "tulis": [
+        "tests/test_keamanan*.py",
+        "docs/SECURITY*.md",
+        "docs/tim/laporan/**"
+      ]
+    },
+    "code-reviewer": {
+      "tulis": [
+        "docs/tim/laporan/**"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "e-Rapor SMK - Edit Massal Guru Mapel",
+  "version": "1.2.0",
+  "description": "Edit massal guru mapel, serta pulihkan peta guru dan kepala sekolah setelah tarik Dapodik.",
+  "minimum_chrome_version": "111",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://rapor.smkn1badegan.sch.id/data_pembelajaran*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://rapor.smkn1badegan.sch.id/data_pembelajaran*",
+        "https://rapor.smkn1badegan.sch.id/data_sekolah*"
+      ],
+      "js": [
+        "kepsek.js"
+      ],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ]
+}

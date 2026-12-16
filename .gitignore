@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+dist/
+# data sekolah: jangan pernah diunggah
+peta_guru_*.json
+data_pembelajaran_guru*.csv
+
+# Mode Tim (studio-kit): identitas meja per worktree
+.claude/tim/*.local.*

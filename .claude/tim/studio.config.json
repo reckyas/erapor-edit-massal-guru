@@ -1,0 +1,11 @@
+{
+  "$catatan": "Konfigurasi meja Mode Tim (tools/tim/meja.mjs). port: basis per layanan, port slot N = basis + N. db: null bila proyek tanpa DB; contoh di README studio-kit. salinLokal: berkas lokal tak ter-commit yang disalin ke worktree baru (jangan keystore). paketPeran: folder paket yang dependensinya perlu dipasang per jabatan. Opsional: db.perintahBuat (argv memuat {db}, dijalankan saat buka untuk DB test & dev slot), db.perintahTest (teks perintah test di petunjuk), db.paket (petunjuk DB hanya untuk jabatan berpaket itu), envSlot, petunjukSlot (larik teks dengan {slot} / {port.<nama>}, mis. \"dev server: slot{slot}-server ({port.server})\"). Izin tulis per tiket: meja.mjs buka --tulis-tambahan \"glob,glob\". statusline: null, atau { \"rantai\": [\"node\", \"tools/x.mjs\"], \"sambung\": false } → skrip status line proyek dijalankan oleh .claude/statusline.mjs (tanpa shell, stdin sama, batas 1,5 dtk); keluaran diabaikan kecuali sambung true (baris pertama ditambahkan di ujung). statusLine di .claude/settings.json harus tetap menunjuk .claude/statusline.mjs.",
+  "branchUtama": "main",
+  "folderWorktree": "../worktrees",
+  "port": {},
+  "db": null,
+  "salinLokal": [],
+  "paketPeran": {},
+  "perintahPasang": "npm ci --prefix {paket}",
+  "statusline": null
+}
