@@ -34,6 +34,13 @@ Kedua skrip berjalan di world `MAIN` karena memakai jQuery milik halaman. Akibat
 ## Belum dibuktikan
 Semua fitur simpan lolos di server tiruan. Belum ada konfirmasi hasil dari e-Rapor asli maupun tarikan Dapodik sungguhan.
 
+## Second Brain
+- Vault: E:/Second Brain (aturan: AGENTS.md di vault)
+- Catatan proyek: 02 Proyek/e-Rapor Edit Massal Guru.md
+- Pengetahuan: 03 Pengetahuan/*e-Rapor Edit Massal Guru*
+- Onboarding vault selesai 2026-12-16. Update vault HANYA atas perintah Recky.
+- Cara kerja: Mode Tim studio-kit (02 Proyek/Studio Kit.md). Perbaikan cara kerja yang berguna untuk semua proyek → usulkan ke studio-kit (jangan edit mesin kit di repo ini).
+
 <!-- studio-kit:mulai (blok ini dikelola studio-kit; edit di luar penanda) -->
 ## Mode Tim (multi-agent) — dipasang dari studio-kit
 Banyak agent Claude berjabatan bekerja paralel. Buku pegangan: **`docs/tim/SOP_TIM.md`** · papan tiket: `docs/tim/PAPAN.md` · jabatan: `.claude/agents/` · konfigurasi meja: `.claude/tim/studio.config.json`. User = CEO (Reckyas).
